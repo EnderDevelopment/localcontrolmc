@@ -1,0 +1,9 @@
+{
+  "item.vrheadcontrol.vr_headset": "VR Headset",
+  "key.vrheadcontrol.category": "VR Head Control",
+  "key.vrheadcontrol.toggle": "Toggle VR Mode",
+  "key.vrheadcontrol.look_up": "Look Up (Head)",
+  "key.vrheadcontrol.look_down": "Look Down (Head)",
+  "key.vrheadcontrol.look_left": "Look Left (Head)",
+  "key.vrheadcontrol.look_right": "Look Right (Head)"
+}

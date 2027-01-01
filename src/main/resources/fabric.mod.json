@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "vrheadcontrol",
+  "version": "1.0.0",
+  "name": "VR Head Control",
+  "description": "VR-style head control without a remote: keep a VR Headset in your inventory and control your view with look keys.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.vrheadcontrol.VrHeadControlMod"
+    ],
+    "client": [
+      "com.example.vrheadcontrol.client.VrClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

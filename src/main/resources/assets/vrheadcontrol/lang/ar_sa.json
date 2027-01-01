@@ -1,0 +1,9 @@
+{
+  "item.vrheadcontrol.vr_headset": "خوذة الواقع الافتراضي",
+  "key.vrheadcontrol.category": "تحكم الرأس VR",
+  "key.vrheadcontrol.toggle": "تشغيل/إيقاف وضع VR",
+  "key.vrheadcontrol.look_up": "النظر للأعلى (الرأس)",
+  "key.vrheadcontrol.look_down": "النظر للأسفل (الرأس)",
+  "key.vrheadcontrol.look_left": "النظر لليسار (الرأس)",
+  "key.vrheadcontrol.look_right": "النظر لليمين (الرأس)"
+}
